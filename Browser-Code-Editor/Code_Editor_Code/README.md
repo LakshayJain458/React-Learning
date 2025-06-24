@@ -1,12 +1,62 @@
-# React + Vite
+# 🚀 Browser Code Editor
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern, browser-based code editor built with **React**, **Chakra UI**, and **Monaco Editor**, featuring dynamic language selection and code execution via the **Piston API**.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## ✨ Features
 
-## Expanding the ESLint configuration
+* 🌟 Monaco code editor with dark theme
+* 🌟 Language selector with versions (JavaScript, Python, C++, Java, PHP, etc.)
+* 🌟 Live code execution powered by [Piston API](https://emkc.org/api/v2/piston)
+* 🌟 Responsive UI with Chakra components
+* 🌟 Syntax-highlighted output and error display
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## 🛠 Tech Stack
+
+* React
+* Chakra UI
+* @monaco-editor/react
+* Axios (for API calls)
+* Piston API (for code execution)
+
+---
+
+## 🚀 Run locally
+
+```bash
+npm install
+npm start
+```
+
+Then open: [http://localhost:3000](http://localhost:3000)
+
+---
+
+## 📂 Project structure (main parts)
+
+```
+/components
+  └── CodeEditor.jsx
+  └── Lang_Selector.jsx
+  └── Code_Output.jsx
+/API
+/App
+/Languages
+/main
+```
+
+---
+
+## 📌 Note
+
+👉 The app uses Piston's **public API** (rate limited to 5 req/sec).
+👉 For heavy usage, consider [self-hosting Piston](https://github.com/engineer-man/piston).
+
+---
+
+## 🙌 Final words
+"Happy coding! Feel free to fork and extend the editor your way."
+
